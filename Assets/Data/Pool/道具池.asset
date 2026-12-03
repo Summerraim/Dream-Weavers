@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3bcbdc43c76e84743940c2df826d5859, type: 3}
-  m_Name: ItemPool
+  m_Name: "\u9053\u5177\u6C60"
   m_EditorClassIdentifier: 
   PoolId: ItemPool
   DisplayName: "\u9053\u5177\u6C60"
